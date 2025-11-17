@@ -17,7 +17,8 @@ My goals are to become a Web developer with a background in the backend process 
 
 ## Let's Connect!
 
-- Here is my LinkedIn profile (www.linkedin.com/in/dustintrinh)
+- Here is my LinkedIn profile (www.linkedin.com/in/dustintrinh).
+
 Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
 
 
